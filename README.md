@@ -118,3 +118,17 @@ The `/predict` endpoint successfully processes the input features and predicts t
 **HTTP Status:** 200 OK
 
 ![Prediction Result](ScreenShot/prediction-result.png)
+
+## 📦 Project Contents
+
+- **Model Training:** Random Forest classifier using Scikit-learn.
+- **Model Tracking:** MLflow experiment tracking and evaluation metrics.
+- **Model API:** FastAPI application with `/health` and `/predict` endpoints.
+- **Saved Model:** Trained Random Forest model (`.pkl`).
+- **Docker:** Dockerfile and Docker requirements for containerization.
+- **Evaluation:** Classification report and confusion matrix.
+- **Screenshots:** Docker container, API health check, and prediction results.
+
+## 🛠️ Technologies Used
+
+Python | Scikit-learn | MLflow | FastAPI | Docker | Git | GitHub
